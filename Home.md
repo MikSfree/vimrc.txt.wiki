@@ -12,11 +12,7 @@
     ls /etc
     cp /etc/pacman.conf /home/user/blabla.conf
 
-'ls /etc'
-'cp /etc/pacman.conf /home/user/blabla.conf'
-
-'ls /etc
-cp /etc/pacman.conf /home/user/blabla.conf'
+Копируем 'pacman.conf' в '/home/user/blabla.conf'
 
 ### ta da da dam
 * a
