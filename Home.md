@@ -5,6 +5,12 @@
 > la la
 > bla bla
 
+# parted /dev/sd(x)
+    (parted) mklabel msdos
+    (parted) mkpart primary ext4 0% 90%
+    (parted) set (Number from print) boot on
+    (parted) mkpart primary linux-swap 90% 100%
+
 ***
 
     ls /etc
