@@ -15,5 +15,5 @@
 ### ta da da dam
 * a
     + b
-        *b1
+        * b1
 - c
